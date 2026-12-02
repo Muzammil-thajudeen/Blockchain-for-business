@@ -2,8 +2,8 @@
 EX.NO-1
 CREATING A PRIVATE DATE: BLOCKCHAIN
 ## Name: Mohamed Muzammil
-##Reg No:212225100027
-AIM
+## Reg No:212225100027
+## AIM
 To create a Private Blockchain and to add nodes, create accounts, transfer Ether into it by creating
 and deploying Smart contract.
 PROCEDURE
