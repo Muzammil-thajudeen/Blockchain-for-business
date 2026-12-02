@@ -1,6 +1,8 @@
 
 EX.NO-1
 CREATING A PRIVATE DATE: BLOCKCHAIN
+## Name: Mohamed Muzammil
+##Reg No:212225100027
 AIM
 To create a Private Blockchain and to add nodes, create accounts, transfer Ether into it by creating
 and deploying Smart contract.
@@ -116,7 +118,8 @@ OUTPUT
 # Deploying Transaction in Remix
 7
 # Contract Creation Output in Command Prompt
-<img width="1180" height="492" alt="image" src="https://github.com/user-attachments/assets/fc0eaa31-1340-4c3e-8410-3ca49a1f4dcd" />
+<img width="1202" height="950" alt="Screenshot 2026-11-30 102729" src="https://github.com/user-attachments/assets/9530fa0e-7bcd-4e07-a5b4-96caf94b29d8" />
+
 
 RESULT: Thus, the Private Blockchain is created, nodes are added with accounts, and Ether is transferred
 into it by creating and deploying Smart contract successfully
